@@ -1,0 +1,110 @@
+body{
+    background-image: url("images/it.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+.title{
+    font-family:cursive;
+    color: deeppink;
+     font-size: 50px;
+     text-align: center;
+}
+#nav1{
+    font-family: cursive;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+#add{
+    font-family:cursive;
+    color: deeppink;
+    border-style:double;
+    border-radius: 50px;
+    border-color: deeppink;
+    text-align: center;
+    margin-bottom: 20px;
+}
+#addcourse{
+    width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #fff0f5;
+    font-family:cursive;
+    color: deeppink;
+    border-style:double;
+    border-radius: 20px;
+    border-color: deeppink;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+#nav1 a{
+    background-color: lemonchiffon;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+#nav1 a:hover{
+    background-color: deeppink;
+    transform: scale(1.1);
+}
+#table{
+    border-collapse: collapse;
+    margin: 30px auto;
+    width: 60%;
+    background-color: lemonchiffon;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0, 0,0.2);
+    width: 60%;
+    margin: 30px auto;
+}
+#th{
+    background-color: #ff69b4;
+    color: white;
+    padding: 12px;
+    font-size: 18px;
+}
+#td{
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+#tr:hover{
+    background-color: #ffe4e1;
+    transition: 0.3s;
+}
+#label{
+    font-weight: bold;
+    color: #ff1493;
+}
+#input , textarea{
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+#input:focus , textarea:focus{
+    border-color: deeppink;
+    box-shadow: 0 0 5px deeppink;
+}
+#input[type="submit"]{
+    background: deeppink;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+#input[type="submit"]:hover{
+    background: #ff1493;
+    transform: scale(1.05);
+}
+#home{
+    font-family:cursive;
+    color: black;
+}
